@@ -1,0 +1,194 @@
+/* ==========================================================================
+   GLOBAL ONLY: design tokens, reset, base typography and the few primitives
+   shared by every section. Everything section-specific lives in its own TSX.
+   Palette: cream 60%, bright pink 30%, lilac 10%; dark brown for text only.
+   ========================================================================== */
+
+:root {
+  --ink: #2b2523;
+  --pink: #ff8fb1;
+  --lav: #c8a2ff;
+  --cream: #fff9f2;
+  --text: #2b2523;
+
+  --pad: clamp(20px, 5vw, 64px);
+  --gut: max(var(--pad), calc((100% - 1200px) / 2));
+  --hh: 84px;
+  --r: 32px;
+  --ring: var(--ink);
+  --line: rgb(43 37 35 / 0.14);
+
+  --sans: var(--font-dm-sans), 'DM Sans', system-ui, sans-serif;
+  --serif: var(--font-fraunces), Fraunces, 'Iowan Old Style', 'Times New Roman', serif;
+
+  color-scheme: light;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--hh) + env(safe-area-inset-top, 0px) + 8px);
+  scrollbar-color: var(--ink) var(--pink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-optical-sizing: auto;
+}
+html.lock {
+  overflow: hidden;
+}
+
+::selection {
+  background: var(--lav);
+  color: var(--ink);
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font: 400 1.0625rem/1.65 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+/* ---- typography ---- */
+h1,
+h2,
+h3,
+.h {
+  font-family: var(--sans);
+  font-weight: 800;
+  line-height: 1.02;
+  margin: 0;
+  text-wrap: balance;
+}
+h2 {
+  font-size: clamp(2.5rem, 6.5vw, 4.5rem);
+  letter-spacing: -0.035em;
+}
+h3 {
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+p,
+li {
+  text-wrap: pretty;
+}
+a {
+  color: inherit;
+}
+em,
+.accent {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.05em;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font: 700 0.875rem/1.3 var(--sans);
+  letter-spacing: 0.01em;
+}
+:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* ---- colour tones (replaces the old c-burg / c-soft / c-acc / c-lav / c-white) ---- */
+.tone-pink {
+  background: var(--pink);
+  color: var(--ink);
+}
+.tone-lav {
+  background: var(--lav);
+  color: var(--ink);
+}
+.tone-cream {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+/* ---- section shell: a rounded "sheet" that slides over the previous section ---- */
+.sheet {
+  position: relative;
+  margin-top: calc(var(--r) * -1);
+  border-radius: var(--r) var(--r) 0 0;
+  padding: clamp(88px, 11vw, 160px) var(--gut);
+}
+.sheet p {
+  max-width: 65ch;
+}
+.sheet .lead {
+  max-width: 34rem;
+  margin: 20px 0 clamp(40px, 6vw, 72px);
+  font-size: clamp(1.125rem, 1.5vw, 1.3125rem);
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+/* ---- two-column layout shared by Process, About, Reviews, FAQ ---- */
+.split {
+  display: grid;
+  gap: clamp(40px, 7vw, 112px);
+  align-items: start;
+}
+.split.mid {
+  align-items: center;
+}
+@media (min-width: 900px) {
+  .split {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+  .stick {
+    position: sticky;
+    top: calc(var(--hh) + 24px);
+  }
+}
+
+/* ---- blinking record dot (hero timecode + work phone) ---- */
+.rec-dot::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: rec 1.2s steps(2) infinite;
+}
+@keyframes rec {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* ---- links: underline nudges away on hover ---- */
+@media (hover: hover) and (pointer: fine) {
+  a:not(.btn):not(.wk):not(.links a) {
+    transition: text-underline-offset 0.2s;
+  }
+  a:not(.btn):not(.wk):hover {
+    text-underline-offset: 0.3em;
+  }
+}
+
+/* ---- reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
