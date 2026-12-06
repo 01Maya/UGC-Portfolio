@@ -9,3 +9,5 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 ---
 
 ## Website Sections
+
+- **Hero:** Creator introduction and call-to-action.
