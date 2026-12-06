@@ -7,3 +7,5 @@ A modern, editorial-style portfolio website for Daisy Belle, a Lisbon-based UGC 
 A visually engaging portfolio designed to showcase creative projects, highlight collaboration services, and connect with brands through smooth interactions and responsive layouts.
 
 ---
+
+## Website Sections
