@@ -11,3 +11,5 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 ## Website Sections
 
 - **Hero:** Creator introduction and call-to-action.
+- **Featured Work:** Beauty, food, fashion, and lifestyle projects.
+- **Services:** UGC packages and collaboration offerings.
