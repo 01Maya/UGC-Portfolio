@@ -18,3 +18,6 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - **Testimonials:** Interactive client review carousel.
 - **FAQ:** Expandable frequently asked questions.
 - **Contact:** Brand inquiries and collaborations.
+
+
+## Features
