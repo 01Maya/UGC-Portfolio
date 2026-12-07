@@ -17,3 +17,4 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - **About Me:** Creator background and personal story.
 - **Testimonials:** Interactive client review carousel.
 - **FAQ:** Expandable frequently asked questions.
+- **Contact:** Brand inquiries and collaborations.
