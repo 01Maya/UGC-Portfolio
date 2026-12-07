@@ -16,3 +16,4 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - **How It Works:** Four-step collaboration process.
 - **About Me:** Creator background and personal story.
 - **Testimonials:** Interactive client review carousel.
+- **FAQ:** Expandable frequently asked questions.
