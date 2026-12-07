@@ -14,3 +14,4 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - **Featured Work:** Beauty, food, fashion, and lifestyle projects.
 - **Services:** UGC packages and collaboration offerings.
 - **How It Works:** Four-step collaboration process.
+- **About Me:** Creator background and personal story.
