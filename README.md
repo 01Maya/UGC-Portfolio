@@ -22,3 +22,5 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 ---
 
 ## Features
+
+- Minimal editorial-inspired design.
