@@ -25,3 +25,6 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 
 - Minimal editorial-inspired design.
 - Responsive and mobile-friendly layout.
+- Interactive portfolio cards.
+- Video-focused project showcase.
+
