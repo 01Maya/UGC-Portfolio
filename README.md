@@ -19,5 +19,6 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - **FAQ:** Expandable frequently asked questions.
 - **Contact:** Brand inquiries and collaborations.
 
+---
 
 ## Features
