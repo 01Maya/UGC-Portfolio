@@ -31,3 +31,4 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Smooth scrolling and intuitive navigation.
 - Modern hover effects and micro-interactions.
 
+---
