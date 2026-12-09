@@ -28,3 +28,5 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Interactive portfolio cards.
 - Video-focused project showcase.
 - Service packages and testimonials.
+- Smooth scrolling and intuitive navigation.
+
