@@ -27,4 +27,4 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Responsive and mobile-friendly layout.
 - Interactive portfolio cards.
 - Video-focused project showcase.
-
+- Service packages and testimonials.
