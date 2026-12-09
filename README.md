@@ -32,3 +32,5 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Modern hover effects and micro-interactions.
 
 ---
+
+## Animations & Effects
