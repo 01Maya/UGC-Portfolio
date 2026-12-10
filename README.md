@@ -42,3 +42,5 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Interactive hover and card lift effects.
 - Smooth carousel and accordion transitions.
 - Button micro-interactions.
+
+---
