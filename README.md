@@ -39,4 +39,4 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Slide-up and staggered transitions.
 - Text and image reveal effects.
 - Subtle parallax movement.
-
+- Interactive hover and card lift effects.
