@@ -40,3 +40,4 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Text and image reveal effects.
 - Subtle parallax movement.
 - Interactive hover and card lift effects.
+- Smooth carousel and accordion transitions.
