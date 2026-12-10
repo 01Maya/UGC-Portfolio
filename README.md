@@ -38,4 +38,5 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Scroll reveal and fade-in animations.
 - Slide-up and staggered transitions.
 - Text and image reveal effects.
+- Subtle parallax movement.
 
