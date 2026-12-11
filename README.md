@@ -44,3 +44,5 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Button micro-interactions.
 
 ---
+
+## Tech Stack
