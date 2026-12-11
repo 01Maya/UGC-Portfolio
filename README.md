@@ -46,3 +46,6 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 ---
 
 ## Tech Stack
+
+- Next.js
+- TypeScript
