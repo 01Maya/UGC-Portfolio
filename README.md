@@ -53,3 +53,5 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Framer Motion
 - Lucide React
 - Vercel
+
+---
