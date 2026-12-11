@@ -49,3 +49,7 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 
 - Next.js
 - TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- Vercel
