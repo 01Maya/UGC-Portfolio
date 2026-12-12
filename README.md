@@ -55,3 +55,12 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 - Vercel
 
 ---
+
+## Getting Started
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd daisy-belle
+npm install
+npm run dev
+```
