@@ -70,3 +70,4 @@ Open `http://localhost:3000` to view the project locally.
 
 ## Project Goal
 
+To create a professional digital presence that showcases UGC creativity, builds brand credibility, and encourages collaboration opportunities.
