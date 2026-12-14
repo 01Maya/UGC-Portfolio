@@ -67,3 +67,6 @@ npm run dev
 Open `http://localhost:3000` to view the project locally.
 
 ---
+
+## Project Goal
+
