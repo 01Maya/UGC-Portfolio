@@ -60,6 +60,8 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 
 https://daisybellep.vercel.app/
 
+---
+
 ## Getting Started
 
 ```bash
