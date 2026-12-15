@@ -56,6 +56,8 @@ A visually engaging portfolio designed to showcase creative projects, highlight 
 
 ---
 
+## Preview
+
 ## Getting Started
 
 ```bash
